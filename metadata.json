@@ -1,0 +1,6 @@
+{
+  "name": "Malam Teror: Lima Malam",
+  "description": "Game horror CCTV interaktif mirip FNAF 7. Bertahanlah dari pukul 12 malam hingga 6 pagi menghadapi boneka animatronik mistis!",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

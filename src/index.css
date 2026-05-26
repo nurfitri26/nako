@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@keyframes flicker {
+  0% { opacity: 0.15; }
+  50% { opacity: 0.08; }
+  100% { opacity: 0.22; }
+}
+
+body {
+  background-color: #030303;
+  color: #e2e8f0;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
